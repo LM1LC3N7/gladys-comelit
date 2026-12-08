@@ -184,6 +184,7 @@ up to date at the end of every milestone.
   no end-to-end test in a container; never run against a real bridge, Vedo
   or intercom; the ICONA frames are checked against comelit-client's source
   read by hand (its TypeScript was not run).
+- 2026-12-08 — Logo: permitted; no logo clause found; logo https://comelitgroupusa.com/wp-content/themes/wsk-theme/media/images/logo/footer-logo.svg (site footer, white logo on dark card); holder Comelit Group S.p.A. read in the footer.
 
 ## Decisions after the review (2026-10-18)
 

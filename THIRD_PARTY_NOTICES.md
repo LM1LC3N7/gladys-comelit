@@ -73,3 +73,5 @@ token answered with a response code other than 200 stops the intercom with
 no new try, persisted; the door looked up in the configuration read in the
 same session; the option and the deadline checked right before the first
 opening frame; nothing written after Gladys got its answer.
+
+Comelit and its logo are trademarks of Comelit Group S.p.A.. This integration is unofficial and is not affiliated with, endorsed or sponsored by Comelit Group S.p.A..

@@ -50,3 +50,5 @@ Apache-2.0 (`LICENSE`). The bridge and Vedo protocol is ported from
 Chemelli and contributors, the intercom protocol from
 [comelit-client](https://github.com/madchicken/comelit-client) 3.0.0 by
 Pierpaolo Follia (both Apache-2.0): see `THIRD_PARTY_NOTICES.md`.
+
+Comelit and its logo are trademarks of Comelit Group S.p.A.. This integration is unofficial and is not affiliated with, endorsed or sponsored by Comelit Group S.p.A..

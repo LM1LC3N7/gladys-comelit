@@ -211,3 +211,5 @@ the Vedo and the intercom bridge.
 
 Apache-2.0. Logic ported from aiocomelit and comelit-client (Apache-2.0):
 see `THIRD_PARTY_NOTICES.md`.
+
+Comelit and its logo are trademarks of Comelit Group S.p.A.. This integration is unofficial and is not affiliated with, endorsed or sponsored by Comelit Group S.p.A..

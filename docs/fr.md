@@ -227,3 +227,5 @@ au pont de l'interphone.
 
 Apache-2.0. Logique portée d'aiocomelit et de comelit-client (Apache-2.0) :
 voir `THIRD_PARTY_NOTICES.md`.
+
+Comelit et son logo sont des marques de Comelit Group S.p.A.. Cette intégration est non officielle, sans lien avec Comelit Group S.p.A. ni approuvée par Comelit Group S.p.A..
